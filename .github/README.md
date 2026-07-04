@@ -1,7 +1,7 @@
 # ZekryptID/Baileys - WhatsApp Bot Framework 2026 Spesial Edition
 
 <p align="center">
-  <img src="https://ar-hosting.pages.dev/1776085648324.png" width="300" alt="ZekryptID/Baileys" />
+  <img src="https://zekrypt.web.id/logo" width="300" alt="ZekryptID/Baileys" />
 </p>
 
 <p align="center">
